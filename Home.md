@@ -27,7 +27,7 @@ LICENS
 Apache License 2.0 
  
 MANIFEST
-readme.
+readme.edt
  
  
 项目开发
